@@ -4,8 +4,8 @@ import { ScrollTrigger } from 'gsap/ScrollTrigger'
 
 gsap.registerPlugin(ScrollTrigger)
 
-const FRAME_COUNT = 51
-const SCROLL_DISTANCE = 3000 // px of scroll to play through all frames
+const FRAME_COUNT = 270
+const SCROLL_DISTANCE = 8000 // px of scroll to play through all frames
 
 /**
  * ScrollSequence — the core scroll-driven frame animation.
@@ -34,7 +34,7 @@ function ScrollSequence({ onLoadProgress, onLoadComplete }) {
 
     // Build image path
     const framePath = (i) =>
-      `/ezgif-2050577b67287cce-jpg/ezgif-frame-${String(i + 1).padStart(3, '0')}.jpg`
+      `/image/ezgif-frame-${String(i + 1).padStart(3, '0')}.jpg`
 
     // Fit canvas to viewport, respecting devicePixelRatio
     const sizeCanvas = () => {

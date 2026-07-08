@@ -14,12 +14,12 @@ gsap.registerPlugin(ScrollTrigger)
 
 // Use select frames from the sequence as gallery items
 const galleryItems = [
-  { id: 1, frame: '005', caption: 'The Crown' },
-  { id: 2, frame: '015', caption: 'The Dial' },
-  { id: 3, frame: '025', caption: 'The Movement' },
-  { id: 4, frame: '035', caption: 'The Case' },
-  { id: 5, frame: '045', caption: 'The Bracelet' },
-  { id: 6, frame: '051', caption: 'Complete View' },
+  { id: 1, frame: '030', caption: 'The Crown' },
+  { id: 2, frame: '075', caption: 'The Dial' },
+  { id: 3, frame: '120', caption: 'The Movement' },
+  { id: 4, frame: '165', caption: 'The Case' },
+  { id: 5, frame: '210', caption: 'The Bracelet' },
+  { id: 6, frame: '270', caption: 'Complete View' },
 ]
 
 function Gallery() {
@@ -81,7 +81,7 @@ function Gallery() {
             >
               <div className="gallery__item-image">
                 <img
-                  src={`/ezgif-2050577b67287cce-jpg/ezgif-frame-${item.frame}.jpg`}
+                  src={`/image/ezgif-frame-${item.frame}.jpg`}
                   alt={item.caption}
                   loading="lazy"
                 />
