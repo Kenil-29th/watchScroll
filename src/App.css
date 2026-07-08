@@ -1,0 +1,30 @@
+/* ===== App Container ===== */
+.app {
+  width: 100%;
+  overflow: hidden;
+}
+
+/* ===== Section Shared Styles ===== */
+section {
+  position: relative;
+  width: 100%;
+}
+
+/* ===== Utility Classes ===== */
+.section-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+@media (max-width: 768px) {
+  .section-container {
+    padding: 0 1.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .section-container {
+    padding: 0 1rem;
+  }
+}
